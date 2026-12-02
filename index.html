@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Explore Soni Jwellers in Main Kuie Market, Gorakhpur. Discover jewellery and enquire directly with our family shops."
+    />
+    <title>Soni Jwellers | Jewellery for every moment</title>
+    <link rel="icon" href="assets/logo.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <div class="announcement">
+      Discover wedding & festive designs • Enquire for today’s offers
+      <a href="tel:+918756634377">+91 87566 34377</a>
+    </div>
+    <header>
+      <a class="brand" href="#home"
+        ><img src="assets/logo.svg" alt="" /><span
+          >Soni Jwellers<small>JEWELLERY • GORAKHPUR</small></span
+        ></a
+      ><button id="menu" aria-label="Toggle navigation">☰</button>
+      <nav id="nav">
+        <a href="#home">Home</a><a href="#collections">Collections</a
+        ><a href="#shop">Shop</a><a href="#offers">Offers</a
+        ><a href="#about">Our story</a><a href="#visit">Visit us</a>
+      </nav>
+      <div class="actions">
+        <button id="wish" aria-label="Wishlist">♡ <span id="wc">0</span></button
+        ><button id="bag" aria-label="Shopping bag">
+          Bag <span id="bc">0</span>
+        </button>
+      </div>
+    </header>
+    <main id="home">
+      <section class="hero">
+        <div>
+          <p class="eyebrow">THE SONI SIGNATURE • GORAKHPUR</p>
+          <h1>Made for your<br /><em>golden moments.</em></h1>
+          <p>
+            Discover jewellery for celebrations, everyday elegance and the
+            memories you cherish forever.
+          </p>
+          <a class="btn" href="#shop">Explore jewellery →</a>
+          <a class="outline" href="#visit">Visit our stores</a>
+        </div>
+        <img
+          src="assets/hero.jpg"
+          alt="Illustrative bridal gold jewellery portrait"
+        />
+      </section>
+      <div class="trust">
+        <span>✧ Family-run business</span
+        ><span>◇ Traditional & modern designs</span
+        ><span>♧ Personal assistance</span><span>⌂ Two local shops</span>
+      </div>
+      <section id="collections">
+        <p class="eyebrow">FIND YOUR FAVOURITE</p>
+        <h2>Shop by category</h2>
+        <div id="categories" class="categories"></div>
+      </section>
+      <section id="offers" class="offers">
+        <p class="eyebrow">THE CELEBRATION EDIT</p>
+        <h2>More reasons to sparkle</h2>
+        <p class="muted">
+          Sample promotions — subject to owner approval. Ask the shop for
+          current offers.
+        </p>
+        <div class="offergrid">
+          <article>
+            <small>WEDDING SPECIAL</small>
+            <h3>Up to 20% off</h3>
+            <p>Making charges · selected bridal designs</p>
+            <button data-cat="Necklaces">Explore bridal →</button>
+          </article>
+          <article>
+            <small>FESTIVE EDIT</small>
+            <h3>Up to 10% off</h3>
+            <p>Making charges · selected bangles</p>
+            <button data-cat="Bangles">Explore bangles →</button>
+          </article>
+          <article>
+            <small>EVERYDAY ELEGANCE</small>
+            <h3>Up to 15% off</h3>
+            <p>Making charges · selected rings</p>
+            <button data-cat="Rings">Explore rings →</button>
+          </article>
+        </div>
+      </section>
+      <section class="collection-section">
+        <p class="eyebrow">CURATED FOR YOU</p>
+        <h2>Discover our collections</h2>
+        <div id="featured" class="featured"></div>
+      </section>
+      <section id="shop">
+        <p class="eyebrow">THE JEWELLERY EDIT</p>
+        <h2>Explore our jewellery</h2>
+        <p class="muted">
+          Illustrative designs. Contact us for actual stock, metal purity,
+          weight and current prices.
+        </p>
+        <div class="filters">
+          <input
+            id="search"
+            type="search"
+            placeholder="Search jewellery…"
+            aria-label="Search jewellery"
+          /><select id="category" aria-label="Category"></select
+          ><select id="sort" aria-label="Sort">
+            <option value="default">Featured</option>
+            <option value="az">Name A–Z</option>
+            <option value="za">Name Z–A</option></select
+          ><button id="reset">Reset</button>
+        </div>
+        <p id="count" class="muted" aria-live="polite"></p>
+        <div id="products" class="products"></div>
+      </section>
+      <section class="appointment">
+        <p class="eyebrow">A PERSONAL TOUCH</p>
+        <h2>Find your perfect piece, together.</h2>
+        <p>
+          Planning a wedding or choosing a gift? Speak directly with our family.
+        </p>
+        <a
+          class="btn"
+          href="https://wa.me/918756634377?text=Hello%20Soni%20Jwellers%2C%20I%20would%20like%20to%20arrange%20a%20store%20visit."
+          >Request a store appointment →</a
+        >
+      </section>
+      <section class="story" id="about">
+        <div>
+          <p class="eyebrow">OUR FAMILY, YOUR CELEBRATIONS</p>
+          <h2>A tradition carried forward.</h2>
+          <p>
+            Soni Jwellers is a family jewellery business in Kuie Market,
+            Gorakhpur. Raju Verma runs the main shop, while his father, Suresh
+            Verma, runs the older shop east of Kuie Bazzar Market. Both continue
+            the same jewellery business.
+          </p>
+          <a class="btn" href="#visit">Meet us in store</a>
+        </div>
+        <img
+          src="assets/collection0.jpg"
+          alt="Illustrative traditional bridal necklace"
+        />
+      </section>
+      <section id="visit">
+        <p class="eyebrow">WE LOOK FORWARD TO SEEING YOU</p>
+        <h2>Visit our two shops</h2>
+        <div class="locations">
+          <article>
+            <h3>Main shop</h3>
+            <p>Owner: Raju Verma</p>
+            <p>Main Kuie Market, Sikarigank, Gorakhpur, UP, India</p>
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=Kuie+Market+Sikariganj+Gorakhpur"
+              target="_blank"
+              rel="noopener"
+              >Search on Google Maps ↗</a
+            >
+          </article>
+          <article>
+            <h3>Old shop</h3>
+            <p>Owner: Suresh Verma</p>
+            <p>East of the Kuie Bazzar Market, Gorakhpur, UP, India</p>
+            <a href="tel:+918756634377">Call for directions ↗</a>
+          </article>
+        </div>
+        <p>Questions about jewellery, availability or pricing?</p>
+        <a class="btn" href="https://wa.me/918756634377">Chat on WhatsApp</a>
+        <a class="outline dark" href="tel:+918756634377">Call now</a>
+      </section>
+      <section id="faq">
+        <h2>Frequently asked questions</h2>
+        <details>
+          <summary>How do I order?</summary>
+          <p>
+            Add designs to your bag and send an enquiry through WhatsApp. The
+            shop will confirm availability and pricing.
+          </p>
+        </details>
+        <details>
+          <summary>Are prices fixed online?</summary>
+          <p>
+            No. Please confirm current rates, weight, making charges and
+            applicable taxes with the shop.
+          </p>
+        </details>
+        <details>
+          <summary>Are the photos actual stock?</summary>
+          <p>
+            These are AI-generated illustrative designs, not verified inventory.
+          </p>
+        </details>
+        <details>
+          <summary>Can I arrange delivery or returns?</summary>
+          <p>
+            Please confirm delivery, payment and return terms directly with the
+            shop before purchase.
+          </p>
+        </details>
+      </section>
+    </main>
+    <footer>
+      <a class="brand" href="#home"
+        ><img src="assets/logo.svg" alt="" />Soni Jwellers</a
+      >
+      <p>Raju Verma & Suresh Verma • Gorakhpur, Uttar Pradesh</p>
+      <p>© <span id="year"></span> Soni Jwellers. All rights reserved.</p>
+    </footer>
+    <a
+      class="floating"
+      href="https://wa.me/918756634377"
+      aria-label="Chat on WhatsApp"
+      >WhatsApp</a
+    >
+    <dialog id="modal">
+      <button class="close" id="close" aria-label="Close">×</button>
+      <div id="modalbody"></div>
+    </dialog>
+    <div id="toast" role="status"></div>
+  </body>
+</html>
